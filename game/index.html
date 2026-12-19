@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Archipelago — Lantern Run</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#1b2a4a;font-family:Georgia,'Times New Roman',serif}
+  #sky{display:block;width:100vw;height:100vh;cursor:crosshair}
+  #fallback{position:fixed;inset:auto 16px 16px 16px;color:#ffe9bd;background:rgba(20,24,48,.82);
+    border:1px solid #e8b45a;border-radius:12px;padding:10px 14px;display:none}
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720" aria-label="Senja Archipelago flight game"></canvas>
+<div id="fallback">Senja Archipelago needs JavaScript and canvas to fly.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
